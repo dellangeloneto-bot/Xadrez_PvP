@@ -1,0 +1,7 @@
+{
+// ... existing code ...
+"description": "Treino de xadrez com Jogadas Famosas, Escapadas Defensivas, Manual do Enxadrista, modo 2 Jogadores local e Online P2P.",
+"start_url": "./index.html",
+"scope": "./",
+// ... existing code ...
+}
