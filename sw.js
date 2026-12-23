@@ -1,7 +1,7 @@
 // ============================================================================
 // Service Worker - Academia de Xadrez Tático (PWA Offline)
 // ============================================================================
-const CACHE_NAME = 'academia-xadrez-v2';
+const CACHE_NAME = 'academia-xadrez-v3';
 
 // Arquivos essenciais armazenados em cache para funcionamento offline
 const ASSETS_TO_CACHE = [
